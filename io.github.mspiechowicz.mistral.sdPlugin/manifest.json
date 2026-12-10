@@ -1,0 +1,45 @@
+{
+  "Name": "Mistral Vibe Usage",
+  "Description": "Your Mistral Vibe Code budget on a Stream Deck key: how much of the monthly budget is used and when it starts over. Uses the API key Mistral Vibe already keeps. Linux, native binary, nothing else to install.",
+  "Author": "frogius",
+  "Version": "1.0.0",
+  "Icon": "icon",
+  "Category": "Mistral Vibe Usage",
+  "CategoryIcon": "icon",
+  "SDKVersion": 2,
+  "CodePaths": {
+    "x86_64-unknown-linux-gnu": "x86_64-unknown-linux-gnu/bin/vibe-usage",
+    "aarch64-unknown-linux-gnu": "aarch64-unknown-linux-gnu/bin/vibe-usage"
+  },
+  "CodePathLin": "x86_64-unknown-linux-gnu/bin/vibe-usage",
+  "Software": {
+    "MinimumVersion": "6.0"
+  },
+  "OS": [
+    {
+      "Platform": "linux",
+      "MinimumVersion": "0"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Vibe Budget",
+      "UUID": "io.github.mspiechowicz.mistral.budget",
+      "Icon": "icons/budget",
+      "Tooltip": "How much of the monthly Vibe Code budget is used and when it starts over. Press to read it again.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "icons/key-budget",
+          "Title": "",
+          "ShowTitle": false
+        }
+      ],
+      "PropertyInspectorPath": "pi/inspector.html"
+    }
+  ]
+}
